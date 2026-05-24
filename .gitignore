@@ -1,0 +1,37 @@
+# Root
+/build/
+/.gradle/
+/logs/
+*.log
+
+# Server
+/server/build/
+/server/.gradle/
+/server/logs/
+/server/otp_codes.log
+
+# Client
+/client/node_modules/
+/client/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+out/
+bin/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Tools (SMPPsim logs)
+/tools/smsc-smpp-simulator-main/smppsim*.log*
+/tools/smsc-smpp-simulator-main/*.log.*
+
+# Temp
+gradle.zip
+/gradle-*/
+
+# Local secrets (optional)
+**/application.local.properties
